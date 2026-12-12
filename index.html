@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="登録者83億人を目指すYouTube企画「全人類登録計画」。壮大な目標に対して、毎日、厳密な進捗管理を行います。">
+  <meta name="referrer" content="no-referrer">
+  <title>全人類登録計画 | 公式ホームページ</title>
+  <style>
+    :root { color-scheme: dark; --bg:#090909; --text:#f2f2ee; --muted:#ababab; --line:#333; --max:1120px; }
+    *,*::before,*::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:32px; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; text-underline-offset:5px; text-decoration-thickness:1px; }
+    a:hover { color:#fff; }
+    a:focus-visible { outline:2px solid var(--text); outline-offset:6px; border-radius:2px; }
+    ::selection { background:#ecece7; color:#090909; }
+    .wrap { width:min(var(--max),calc(100% - 96px)); margin-inline:auto; }
+    .skip { position:absolute; left:16px; top:-100px; z-index:5; padding:12px; background:var(--text); color:var(--bg); }
+    .skip:focus { top:12px; }
+    .header { min-height:100px; display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; font-size:14px; font-weight:600; letter-spacing:.13em; text-decoration:none; white-space:nowrap; }
+    .mark { width:13px; height:13px; border:1px solid var(--text); position:relative; flex:none; }
+    .mark::after { content:""; position:absolute; inset:4px; background:var(--text); }
+    .nav { display:flex; gap:28px; font-size:12px; color:var(--muted); }
+    .nav a { padding-block:12px; text-decoration:none; }
+    .mono { font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace; font-variant-numeric:tabular-nums; }
+    .eyebrow { margin:0; font-size:10px; line-height:1.7; letter-spacing:.17em; color:var(--muted); }
+    .hero { padding-block:86px 76px; }
+    .hero-top { display:flex; justify-content:space-between; gap:24px; }
+    .hero-top .serial { text-align:right; white-space:nowrap; }
+    h1 { margin:42px 0 28px; font-size:clamp(66px,8vw,104px); line-height:1.26; font-weight:500; letter-spacing:-.055em; }
+    .lead { margin:0; color:#c3c3c0; font-size:16px; line-height:2.1; letter-spacing:.04em; }
+    .hero-links { margin-top:34px; }
+    .text-link { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; min-height:44px; font-size:12px; text-decoration:none; border-bottom:1px solid #777; }
+    .target { padding:30px 0 22px; border-top:1px solid var(--text); }
+    .target-head { display:flex; justify-content:space-between; gap:20px; font-size:11px; letter-spacing:.12em; }
+    .target-head span:last-child { color:var(--muted); }
+    .target-number { display:flex; align-items:baseline; gap:16px; margin:25px 0 29px; }
+    .target-number strong { font-family:"Helvetica Neue",Arial,sans-serif; font-size:clamp(36px,7.9vw,101px); line-height:1.1; font-weight:300; letter-spacing:-.055em; white-space:nowrap; font-variant-numeric:tabular-nums; }
+    .target-number span { font-size:16px; }
+    .target-foot { margin:0; font-size:11px; line-height:1.9; color:var(--muted); }
+    .specs { display:grid; grid-template-columns:1fr 1fr 1fr; margin:18px 0 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .specs > div { padding:24px 20px 24px 0; }
+    .specs > div + div { padding-left:28px; border-left:1px solid var(--line); }
+    dt { color:var(--muted); font-size:11px; letter-spacing:.08em; }
+    dd { margin:10px 0 0; font-size:14px; line-height:1.7; }
+    .section { padding:74px 0; display:grid; grid-template-columns:1fr 2fr; gap:36px; border-bottom:1px solid var(--line); }
+    .section-label { font-size:11px; letter-spacing:.12em; color:var(--muted); margin:5px 0; }
+    h2 { margin:0 0 24px; font-size:clamp(23px,3vw,32px); line-height:1.5; font-weight:500; letter-spacing:.02em; }
+    .copy { margin:0; max-width:640px; color:#c3c3c0; font-size:14px; line-height:2.2; }
+    .copy + .copy { margin-top:18px; }
+    .rules { margin:0; padding:0; list-style:none; }
+    .rules li { display:grid; grid-template-columns:28px 1fr; gap:16px; padding:16px 0; border-top:1px solid var(--line); color:#c3c3c0; font-size:14px; line-height:1.9; }
+    .rules li:last-child { border-bottom:1px solid var(--line); }
+    .rules .n { font-size:10px; color:var(--muted); padding-top:4px; }
+    .annotation { margin:22px 0 0; color:var(--muted); font-size:12px; line-height:1.9; }
+    .closing { display:flex; align-items:center; justify-content:space-between; gap:30px; padding:46px 0; }
+    .closing p { margin:0; font-size:15px; line-height:1.9; }
+    .footer { border-top:1px solid var(--line); display:flex; justify-content:space-between; flex-wrap:wrap; gap:18px 28px; padding:26px 0 36px; color:var(--muted); font-size:10px; line-height:1.9; }
+    .footer p { margin:0; }
+    .footer a { font-size:11px; }
+    @media(min-width:1500px) { .hero { padding-top:104px; } }
+    @media(max-width:700px) {
+      .wrap { width:calc(100% - 40px); }
+      .header { min-height:82px; gap:12px; }
+      .brand { font-size:12px; letter-spacing:.06em; gap:9px; }
+      .nav { gap:16px; font-size:11px; }
+      .nav .about-link { display:none; }
+      .hero { padding-block:55px 51px; }
+      .hero-top { gap:12px; }
+      .eyebrow { font-size:9px; letter-spacing:.1em; }
+      h1 { font-size:clamp(56px,12.9vw,86px); margin:34px 0 25px; }
+      .lead { font-size:14px; line-height:2; }
+      .lead br { display:none; }
+      .hero-links { margin-top:24px; }
+      .target { padding-top:24px; }
+      .target-number { gap:9px; margin-block:24px; }
+      .target-number strong { font-size:clamp(32px,8.3vw,57px); letter-spacing:-.06em; }
+      .target-number span { font-size:13px; }
+      .target-foot { font-size:10px; }
+      .specs { grid-template-columns:1fr; }
+      .specs > div,.specs > div + div { display:flex; justify-content:space-between; align-items:baseline; gap:20px; padding:18px 0; border-left:0; }
+      .specs > div + div { border-top:1px solid var(--line); }
+      dd { margin:0; font-size:12px; text-align:right; }
+      .section { padding-block:45px; grid-template-columns:1fr; gap:23px; }
+      h2 { font-size:25px; margin-bottom:18px; }
+      .copy,.rules li { font-size:13px; line-height:2; }
+      .closing { padding-block:34px; align-items:flex-start; flex-direction:column; gap:18px; }
+      .closing p { font-size:14px; }
+      .footer { flex-direction:column; padding-bottom:28px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print { body { background:#fff; color:#111; } .nav,.skip { display:none; } .wrap { width:100%; } .copy,.lead,.annotation,.footer { color:#333; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <div class="wrap">
+    <header class="header">
+      <a class="brand" href="./index.html" aria-label="全人類登録計画 ホーム"><span class="mark" aria-hidden="true"></span>全人類登録計画</a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a class="about-link" href="#about">計画について</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a href="https://forms.gle/a954N2Qic6erP9CJ8" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-top">
+          <p class="eyebrow mono" lang="en">HUMANITY SUBSCRIPTION PLAN<br>OFFICIAL WEBSITE</p>
+          <p class="eyebrow mono serial" lang="en">PLAN / 001<br>TIME STANDARD / UTC</p>
+        </div>
+        <h1 id="hero-title">目標は、<br>全人類。</h1>
+        <p class="lead">登録者83億人を目指す、YouTubeの長期企画。<br>その途方もない目標を、毎日まじめに管理します。</p>
+        <div class="hero-links"><a class="text-link" href="#about">計画について<span aria-hidden="true">↓</span></a></div>
+      </section>
+
+      <section class="target" aria-labelledby="target-title">
+        <div class="target-head"><span id="target-title">最終目標 / 登録者数</span><span class="mono" lang="en">FIXED TARGET</span></div>
+        <p class="target-number"><strong>8,300,000,000</strong><span>人</span></p>
+        <p class="target-foot">目標値は本企画の固定値です。現在の世界人口を示すものではありません。</p>
+      </section>
+
+      <dl class="specs" aria-label="計画の基本方針">
+        <div><dt>計測対象</dt><dd>YouTubeチャンネル登録者数</dd></div>
+        <div><dt>更新方針</dt><dd>毎日1回、チャンネルバナーへ反映</dd></div>
+        <div><dt>基準時刻</dt><dd class="mono">00:00 UTC</dd></div>
+      </dl>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <p class="section-label mono" lang="en">01 / THE PROJECT</p>
+        <div>
+          <h2 id="about-title">壮大な目標。厳密な進捗管理。</h2>
+          <p class="copy">「全人類登録計画」は、YouTubeチャンネルの登録者83億人を目指すエンターテインメント企画です。</p>
+          <p class="copy">1人増えれば、進捗。1人減れば、修正。<br>変化がない日も、日付は更新します。<br>目標が遠いことは、記録を休む理由にはなりません。</p>
+          <p class="copy">現在の進捗はチャンネルバナーに記録します。このホームページでは、計画の方針と情報の取り扱いをご案内します。</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="method-title">
+        <p class="section-label mono" lang="en">02 / REPORTING STANDARD</p>
+        <div>
+          <h2 id="method-title">数字には、誠実に。</h2>
+          <ol class="rules">
+            <li><span class="n mono" aria-hidden="true">01</span><span>登録者数はYouTube Data API v3の取得値を使用します。増加も減少も、そのまま反映します。</span></li>
+            <li><span class="n mono" aria-hidden="true">02</span><span>達成率は小数点以下8桁まで表示します。進捗バーの幅は実際の比率に従い、見栄えのための水増しは行いません。</span></li>
+            <li><span class="n mono" aria-hidden="true">03</span><span>毎日UTC 00:00に更新を予約します。実行が遅れた場合も、バナーには実際の生成時刻を記載します。</span></li>
+          </ol>
+          <p class="annotation">APIの登録者数は有効数字3桁に切り捨てられます。達成率・残り人数は本企画が算出する独自の指標であり、YouTubeが提供する公式指標ではありません。予約実行や表示反映に遅延・欠落が生じる場合があります。</p>
+          <p class="annotation">※APIの仕様上、最大約1,000万人の誤差あり。<br>この注意書きは、83億人付近の丸め幅を踏まえて常時表示するものです。現在の登録者数における誤差を示すものではありません。</p>
+        </div>
+      </section>
+
+      <div class="closing">
+        <p>全人類の登録を、<br>淡々とお待ちしています。</p>
+        <a class="text-link" href="./privacy.html">プライバシーポリシー<span aria-hidden="true">↗</span></a>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 全人類登録計画<br>本企画はGoogle LLCおよびYouTubeの公式企画ではありません。</p>
+      <a href="./privacy.html">プライバシーポリシー</a>
+      <a href="https://forms.gle/a954N2Qic6erP9CJ8" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
+      <p class="mono" lang="en">ONE PLAN. ALL HUMANITY.</p>
+    </footer>
+  </div>
+</body>
+</html>
